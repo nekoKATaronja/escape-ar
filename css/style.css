@@ -194,3 +194,53 @@ footer {
     font-size: 9px;
   }
 }
+
+.inventory {
+  margin: 25px 0;
+  padding: 18px;
+  background: #101016;
+  border: 1px solid #393039;
+}
+
+.inventory-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.inventory-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  background: #241820;
+  border: 1px solid #69303a;
+  color: #eee;
+  font-size: 13px;
+}
+
+.inventory-icon {
+  font-size: 22px;
+}
+
+.empty-inventory {
+  color: #888 !important;
+  font-size: 13px;
+}
+
+#collectBtn {
+  margin-top: 12px;
+  font-size: 11px;
+}
+
+#collectBtn:disabled {
+  opacity: .5;
+  cursor: default;
+  transform: none;
+}
+
+.continue-button {
+  background: #315b39 !important;
+  border-color: #578b60 !important;
+}
